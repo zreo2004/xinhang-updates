@@ -5,5 +5,17 @@
     <link>https://github.com/zreo2004/xinhang-updates</link>
     <description>Personal AltTab fork updates</description>
     <language>en</language>
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Sat, 12 Dec 2026 01:21:04 +0800</pubDate>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/zreo2004/xinhang-updates/releases/download/v1.0.0/AltTab-1.0.0.zip"
+        sparkle:version="1.0.0"
+        sparkle:shortVersionString="1.0.0"
+        sparkle:edSignature="8+igfdMrYvysiLR3goLSD/GWsRigAvG5tcV2Hhj1jYpvVbl1byInKLDv18vnh2D2HISLSuJ1Tqh7QYtJ4i4+Dw==" length="5864435"
+        type="application/octet-stream"/>
+    </item>
+
   </channel>
 </rss>
